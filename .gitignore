@@ -18,3 +18,5 @@ node_modules/
 .vscode/
 .idea/
 ```
+/site/learn-*.html
+/dist/

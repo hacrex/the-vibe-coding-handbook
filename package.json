@@ -9,7 +9,8 @@
     "test:smoke": "node scripts/smoke-test.js",
     "test:browser": "node scripts/browser-smoke.js",
     "check": "npm run build && npm run audit:readmes && node --check site/build.js && node --check site/app.js && node --check site/header.js && node --check site/progress.js && npm run test:smoke",
-    "check:generated": "npm run build && git diff --exit-code -- site/data.js site/feed.xml"
+    "check:generated": "npm run build && git diff --exit-code -- site/data.js site/feed.xml site/sitemap.xml",
+    "build:static": "npm run build && node scripts/static-release.js"
   },
   "devDependencies": {
     "playwright": "^1.65.1"

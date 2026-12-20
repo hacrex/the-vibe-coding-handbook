@@ -17,7 +17,6 @@
     initStaggerIndex();
     // initModal();
     initTocNav();
-    initMobileNav();
     initCopyButton();
     initSmoothScroll();
     initFadeObserver();
@@ -301,7 +300,7 @@
 
       var actionHtml = '';
       if ((l.status === 'complete' || userComplete) && lessonPath) {
-        actionHtml = '<a href="lesson.html?path=' + lessonPath + '" class="modal-lesson-read">' + (userComplete ? 'Review' : 'Read') + '</a>';
+        actionHtml = '<a href="learn-' + lessonPath + '.html" class="modal-lesson-read">' + (userComplete ? 'Review' : 'Read') + '</a>';
       }
       var toggleHtml = '';
       if (hasProgress && lessonPath) {
@@ -542,7 +541,7 @@
       if (!p || !p.lessons.length) return;
       var path = lessonPathFromLesson(p.lessons[0], p, idx, 0);
       e.preventDefault();
-      window.location.href = 'lesson.html?path=' + path;
+      window.location.href = 'learn-' + path + '.html';
     });
   }
 
@@ -599,7 +598,7 @@
     }
 
     nameEl.textContent = lessonName;
-    link.href = 'lesson.html?path=' + lastPath;
+    link.href = 'learn-' + lastPath + '.html';
     bar.style.display = '';
   }
 

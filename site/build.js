@@ -26,10 +26,11 @@ const GITHUB_BASE = 'https://github.com/hacrex/the-vibe-coding-handbook/tree/mai
 function getBuildDate() {
   if (process.env.BUILD_DATE) return new Date(process.env.BUILD_DATE);
   try {
-    return new Date(execFileSync('git', [
+    const stamp = execFileSync('git', [
       'log', '-1', '--format=%cI', '--',
       'README.md', 'ROADMAP.md', 'glossary/terms.md'
-    ], { encoding: 'utf8' }).trim());
+    ], { encoding: 'utf8' }).trim();
+    return stamp ? new Date(stamp) : new Date();
   } catch (_) {
     return new Date();
   }
@@ -397,12 +398,14 @@ var GLOSSARY = ${JSON.stringify(glossaryTerms, null, 2)};
   console.log(`\n✅ Generated ${OUTPUT_PATH}`);
 
   // Generate RSS feed
-  const SITE_URL = 'https://vibingcode.dev';
+  const SITE_URL = 'https://vibingcode.guide';
+  const {buildLessons, slugFor} = require("../scripts/build-lessons");
+  buildLessons(phases, SITE_URL);
   const now = BUILD_DATE.toUTCString();
   const rssItems = phases.map(p => {
     const encodedTitle = p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const encodedDesc = (p.desc || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    const link = p.lessons[0] && p.lessons[0].url ? p.lessons[0].url : `${SITE_URL}/`;
+    const link = p.lessons[0] && p.lessons[0].url ? SITE_URL + "/learn-" + slugFor(p.lessons[0]) + ".html" : `${SITE_URL}/`;
     return `  <item>
     <title>${encodedTitle}</title>
     <link>${link}</link>

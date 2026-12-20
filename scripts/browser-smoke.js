@@ -32,9 +32,12 @@ const server = http.createServer((req, res) => {
 (async () => {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const port = server.address().port;
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM_PATH });
   try {
     const page = await browser.newPage();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:') ? route.continue() : route.abort());
     await page.goto(`http://127.0.0.1:${port}/`, { waitUntil: 'networkidle' });
     await page.waitForSelector('#phasesGrid .toc-row');
     assert(/The Vibe Coding Handbook/i.test(await page.title()), 'homepage title missing');
@@ -54,7 +57,15 @@ const server = http.createServer((req, res) => {
     assert(await page.locator('body').innerText().then(text => /catalog|lesson|search/i.test(text)), 'catalog did not render expected content');
 
     await page.goto(`http://127.0.0.1:${port}/lesson.html?path=00-introduction`, { waitUntil: 'networkidle' });
-    assert(await page.locator('body').innerText().then(text => /Introduction|lesson|welcome/i.test(text)), 'lesson route did not render expected content');
+    assert(page.url().endsWith('/learn-00-introduction.html'));
+    assert.match(await page.locator('.lesson-article h1').first().innerText(), /Introduction/i);
+    assert(await page.locator('.lesson-article p').count() > 0);
+    assert(await page.locator('#quizContainer').count());
+    assert.deepStrictEqual(errors, []);
+    const plain = await browser.newPage({javaScriptEnabled: false});
+    await plain.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:') ? route.continue() : route.abort());
+    await plain.goto('http://127.0.0.1:' + port + '/learn-00-introduction.html');
+    assert.match(await plain.locator('.lesson-article h1').first().innerText(), /Introduction/i);
     console.log('Browser smoke tests passed for homepage, theme toggle, search, catalog, and lesson routes.');
   } finally {
     await browser.close();
