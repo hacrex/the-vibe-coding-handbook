@@ -155,6 +155,14 @@ Deliver bug-free code consistently.
 - Training materials prepared
 - Support handoff documented
 
+### A paid pilot with a visible acceptance test
+
+For a small client, set a fixed price for one end-to-end job before quoting a full app. A shop that regularly changes its menu can pilot a page that lets staff upload an authorized product photo and download a draft poster. Agree on one output size, a sample photo, who signs off on the product name and price, and how many revisions the price covers.
+
+Run the pilot as a shop employee on a phone. Verify that the upload accepts the agreed file, the draft preserves the product's identifying details, and the download opens in the right dimensions. Try a missing price as a separate test and have the interface ask for confirmation. Record generation cost, handling time, and revision time before quoting wider use.
+
+If the client later requests an API, give that integration its own acceptance test for authentication, usage records, and failed calls. A [worked guide in Chinese](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) walks through a hosted studio, a limited trial, and an example order.
+
 ### Documentation
 Make maintenance easy.
 
