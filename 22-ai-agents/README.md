@@ -483,3 +483,7 @@ Provide:
 ## Conclusion
 
 AI agents automate complex workflows but require careful design for reliability and safety. In 2026 that means treating coding agents as capable teammates with guardrails: standard project instructions (AGENTS.md, MCP), checkpoints and spending limits on long runs, and verification of every diff before merge. Start simple, iterate based on feedback, and always include human oversight for critical decisions.
+
+## Practice task
+
+Give a file-organizing agent a temporary folder and a three-step budget. Make it stop and report when its proposed action exceeds either limit.

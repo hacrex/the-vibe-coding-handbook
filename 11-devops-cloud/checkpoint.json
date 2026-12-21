@@ -1,0 +1,10 @@
+{
+  "q": "Which release is easiest to reproduce?",
+  "opts": [
+    "The exact artifact tested in staging",
+    "A new build from the latest branch",
+    "An untagged local copy"
+  ],
+  "answer": 0,
+  "explain": "Reusing an immutable artifact avoids drift between environments."
+}

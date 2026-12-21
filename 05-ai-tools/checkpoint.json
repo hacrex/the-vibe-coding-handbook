@@ -1,0 +1,10 @@
+{
+  "q": "Which result best supports accepting a rename?",
+  "opts": [
+    "The assistant reports success",
+    "Call sites resolve and existing tests pass",
+    "More files changed"
+  ],
+  "answer": 1,
+  "explain": "A rename must preserve behavior at the places that use the symbol."
+}

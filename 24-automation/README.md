@@ -220,6 +220,20 @@ Channels: email, SMS, Slack, PagerDuty."
 - Change management
 - Deprecation strategy
 
+## Worked example · A delivery that arrives twice
+
+A form sends event E17 to a task tracker. The tracker saves the task, but the network drops the acknowledgment. Ten seconds later the same event arrives again.
+
+| Delivery | Expected result | Total tasks |
+|---|---|---|
+| E17, first delivery | Create the task | 1 |
+| E17, retry | Return the previous result | 1 |
+| E18, same text | Create a second task | 2 |
+
+Use a unique key combining the event source and event ID. Two identical descriptions can represent legitimate separate tasks. Store the event and task in one transaction when they share a database. For an external tracker, persist a pending job and pass a stable idempotency key to the provider if it supports one.
+
+**Failure drill.** Stop the worker immediately after the remote tracker creates a task. On restart, check the provider for the previous result before retrying. If the provider cannot identify prior work, flag the uncertain outcome for review. Blind retries can create duplicates.
+
 ## Practice Projects
 
 1. **Email Triage**: Auto-categorize and respond
@@ -236,3 +250,7 @@ Channels: email, SMS, Slack, PagerDuty."
 ## Conclusion
 
 Start with high-value, low-risk automations. Build incrementally, monitor closely, and always have manual override options.
+
+## Practice task
+
+Replay the same test webhook twice. Record its event ID and confirm the workflow creates one task.

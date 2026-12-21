@@ -1,0 +1,10 @@
+{
+  "q": "Which observation proves persistence across reloads?",
+  "opts": [
+    "The save button changes color",
+    "The same item appears after refreshing",
+    "The input clears after submission"
+  ],
+  "answer": 1,
+  "explain": "Only a fresh page tests whether the saved item can be read back."
+}

@@ -1,6 +1,6 @@
 # 🎬 39 - Video Tutorials & Walkthroughs
 
-> **Some concepts click faster when you watch someone build.** This section curates video tutorials and walkthroughs for every major handbook topic, from your first AI-generated app to Kubernetes deployment.
+> **Some concepts click faster when you watch someone build.** This section provides outlines for recording your own walkthroughs for every major handbook topic, from your first AI-generated app to Kubernetes deployment.
 > **Watch, code along, and pause to review the generated code.**
 
 **Difficulty:** 🟢 Beginner · **Reading time:** ~8 minutes
@@ -176,3 +176,7 @@ The handbook welcomes community-contributed video walkthroughs. To contribute:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Pause a walkthrough before a deployment step. Predict the output, run the command in a sandbox and compare the two.

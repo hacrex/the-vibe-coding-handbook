@@ -126,3 +126,7 @@ Modern databases are integrating AI directly:
 
 ## Conclusion
 Databases are no longer just passive storage; they are active components of intelligent applications. AI lowers the barrier to entry for complex database management, allowing developers to write optimized queries, design robust schemas, and maintain high performance without needing years of DBA experience. However, understanding the underlying principles of transactions, isolation levels, and indexing remains essential to validate AI suggestions.
+
+## Practice task
+
+Create two test users and a unique email constraint. Insert the same email concurrently and verify exactly one row exists.

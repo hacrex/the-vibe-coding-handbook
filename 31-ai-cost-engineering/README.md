@@ -342,3 +342,7 @@ Now that you can engineer AI costs:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+A batch costs $6 across 20 attempts and produces 12 accepted results. Calculate spend per accepted result and compare it with cost per attempt.

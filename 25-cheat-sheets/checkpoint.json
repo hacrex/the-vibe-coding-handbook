@@ -1,0 +1,10 @@
+{
+  "q": "Which command shows the staged patch?",
+  "opts": [
+    "git branch",
+    "git diff --cached",
+    "git remote -v"
+  ],
+  "answer": 1,
+  "explain": "The cached diff compares the index with the last commit."
+}

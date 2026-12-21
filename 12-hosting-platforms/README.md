@@ -123,3 +123,7 @@ Moving from one platform to another.
 
 ## Conclusion
 The choice of hosting platform depends on the application's specific needs regarding scale, budget, and operational overhead. AI acts as a knowledgeable consultant, helping you navigate the vast array of options, generate the necessary configuration code, and troubleshoot deployment hurdles. Whether you choose the simplicity of Vercel or the power of Kubernetes, AI streamlines the path to production.
+
+## Practice task
+
+Publish a sample static page to a preview. Open its direct URL in a fresh tab and inspect the response for the expected heading.

@@ -72,3 +72,13 @@ Only one person knows the prompts.
 ---
 
 **Goal**: Augmented intelligence, not artificial replacement.
+
+## Worked example · A retry duplicates a save
+
+Start with a fresh cart. Add a single item, simulate a delayed response and submit again. If the cart shows two items, inspect both the outgoing requests and the saved records. Two requests suggest a retry problem. One request with two records points to the server write path.
+
+**Regression check.** Repeat the same request with the same operation ID. Expect one saved item. Then submit a deliberate second addition with a new ID and expect two. This second test catches a fix that blocks all repeated products.
+
+## Practice task
+
+Reproduce a duplicate save with two rapid clicks. Record what happened and add one regression test that fails before the fix.

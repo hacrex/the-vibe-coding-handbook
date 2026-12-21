@@ -258,3 +258,7 @@ AI can help implement compliance requirements:
 AI is a powerful ally in building secure applications, but it's not a replacement for security expertise. By combining AI's ability to generate code, detect vulnerabilities, and automate testing with human judgment and security best practices, developers can create more secure software faster. The key is to maintain a healthy skepticism, verify all security-critical code, and stay informed about evolving threats and defenses.
 
 The 2026 evidence makes that skepticism concrete: 65% of scanned vibe-coded production apps had security issues, generated code passes common vulnerability checks only about half the time regardless of model generation, and the majority of code now entering the world is machine-generated. Fast generation has made security *more* important, not less — scanning every pull request, constraining agent permissions, and keeping humans at the approval gates are what turn AI speed into shipped, trustworthy software.
+
+## Practice task
+
+In a local fixture, create two users with private notes. Verify that each can read their own note and neither can read the other’s.

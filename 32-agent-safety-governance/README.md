@@ -208,3 +208,7 @@ Rate your current agent setup (1 = weak, 5 = strong):
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Define a read-only assistant role and test it with a mock write request. Verify that the tool layer denies the request and records the decision.

@@ -1,0 +1,10 @@
+{
+  "q": "Two isolated tests pass but the combined feature fails. What was missing?",
+  "opts": [
+    "An integration check across the shared interface",
+    "A third independent summary",
+    "Longer agent names"
+  ],
+  "answer": 0,
+  "explain": "Local correctness cannot establish agreement at a boundary."
+}

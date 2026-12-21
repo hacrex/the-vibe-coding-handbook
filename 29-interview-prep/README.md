@@ -98,3 +98,17 @@ Include: base, equity, bonus, benefits."
 ---
 
 **Key**: Consistent practice with feedback beats cramming.
+
+## Mock interview · First repeated value
+
+**Interviewer.** Given the sequence B, A, A, B, which duplicate comes first?
+
+Ask whether “first” means the earliest second occurrence (A) or the earliest original position among repeated values (B). These definitions lead to different solutions.
+
+For the earliest second occurrence, keep a set of seen values. Read left to right and return the first value already in the set. For the earliest original position, count each value and then scan from the start for the first count above one. With ordinary hash tables both approaches take linear time on average and use space proportional to the number of distinct values.
+
+**Follow-up.** For a stream that cannot be replayed, which answer can you produce as soon as the first repetition arrives? Only the earliest second occurrence is settled. An earlier item might still repeat later.
+
+## Practice task
+
+Explain how you would find duplicate items in a list. Work through an empty list, repeated values and a list with no duplicates.

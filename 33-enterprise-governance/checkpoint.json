@@ -1,0 +1,10 @@
+{
+  "q": "Which record makes an exception auditable?",
+  "opts": [
+    "A permanent chat reaction",
+    "An owner, reason, scope and expiry date",
+    "A verbal agreement with no date"
+  ],
+  "answer": 1,
+  "explain": "Reviewers need to reconstruct the decision and know when it expires."
+}

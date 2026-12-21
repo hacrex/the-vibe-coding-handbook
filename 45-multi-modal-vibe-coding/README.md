@@ -253,3 +253,7 @@ Multi-modal inputs introduce new risks:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Turn a screenshot into a form. Add a keyboard focus state, a validation error and a narrow-screen layout that the image does not show.

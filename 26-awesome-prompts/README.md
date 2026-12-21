@@ -1625,3 +1625,7 @@ Have a great prompt to share? Please contribute!
 ---
 
 *Last Updated: 2024 | Community-Maintained Collection*
+
+## Practice task
+
+Choose a prompt from this collection. Replace every placeholder and add one example that the answer must reject.

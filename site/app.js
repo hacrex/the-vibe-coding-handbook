@@ -97,6 +97,7 @@
     var phasePct = stats.phases > 0 ? (stats.completePhases / stats.phases) * 100 : 0;
     var glossaryCount = (typeof GLOSSARY !== 'undefined') ? GLOSSARY.length : 0;
 
+    setText('[data-stat="tasks"]', stats.lessons);
     setText('[data-stat="complete-frac"]', stats.complete + ' / ' + stats.lessons);
     setText('[data-stat="phases-frac"]', stats.completePhases + ' / ' + stats.phases);
     setText('[data-stat="glossary-count"]', String(glossaryCount));

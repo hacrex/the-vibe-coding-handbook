@@ -2,7 +2,7 @@
 
 A comprehensive comparison and guide to the best AI-powered development tools in 2026.
 
-> **Last updated: November 2026** — covers the current tool landscape (Claude Code, Cursor Composer 2.5, Codex, Antigravity 2.0, Devin Desktop) and 2026 pricing.
+> **Check before choosing a tool.** Model names, availability, prices and benchmark figures below are unverified snapshots. Confirm the exact model ID and region in the provider’s catalog. Test your own workload before budgeting.
 
 ---
 
@@ -2078,3 +2078,7 @@ Remember: Tools amplify your skills but don't replace fundamentals. Use AI to ac
 ---
 
 *Last Updated: November 2026 | Contributed by the Vibe Coding Community*
+
+## Practice task
+
+Try a rename in a disposable project using two assistants. Compare missed references and unrelated edits with git diff.

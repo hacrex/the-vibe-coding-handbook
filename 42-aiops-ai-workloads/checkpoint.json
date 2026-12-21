@@ -1,0 +1,10 @@
+{
+  "q": "Which comparison helps isolate a release regression?",
+  "opts": [
+    "Two unrelated time periods with different loads",
+    "Total requests since launch",
+    "Canary and baseline under comparable traffic"
+  ],
+  "answer": 2,
+  "explain": "Similar workloads make a difference in behavior easier to attribute."
+}

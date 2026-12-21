@@ -1,0 +1,10 @@
+{
+  "q": "Which probe controls whether the pod receives ordinary Service traffic?",
+  "opts": [
+    "A CPU utilization metric",
+    "Readiness",
+    "Liveness"
+  ],
+  "answer": 1,
+  "explain": "Readiness determines endpoint eligibility while liveness can trigger a restart."
+}

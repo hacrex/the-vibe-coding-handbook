@@ -1,0 +1,10 @@
+{
+  "q": "What strengthens a claim about faster delivery?",
+  "opts": [
+    "A larger headline percentage",
+    "Comparable tasks with recorded start and finish times",
+    "A quote with no baseline"
+  ],
+  "answer": 1,
+  "explain": "A documented baseline allows readers to evaluate the comparison."
+}

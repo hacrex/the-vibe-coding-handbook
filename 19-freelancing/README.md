@@ -386,3 +386,7 @@ Sustain long-term success.
 
 ## Conclusion
 Freelancing with AI enhancement lets you deliver exceptional value while working fewer hours. Focus on building relationships, not just completing projects. Use AI to handle administrative overhead, improve communication, and accelerate delivery. The key is positioning yourself as a strategic partner rather than a commodity coder. Charge premium rates, deliver outstanding results, and build a sustainable practice that supports your ideal lifestyle.
+
+## Practice task
+
+Draft a quote for a three-page website. Specify revision limits, acceptance criteria and how an extra page changes the estimate.

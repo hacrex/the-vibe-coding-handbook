@@ -1,0 +1,10 @@
+{
+  "q": "What must survive a retry after a lost response?",
+  "opts": [
+    "A stored association between the key and the result",
+    "An animated progress bar",
+    "A new order ID on every attempt"
+  ],
+  "answer": 0,
+  "explain": "The server needs a durable way to recognize a completed request."
+}

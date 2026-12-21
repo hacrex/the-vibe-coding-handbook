@@ -1,0 +1,10 @@
+{
+  "q": "Which value should identify a duplicate delivery?",
+  "opts": [
+    "A new random value per retry",
+    "The current wall-clock time",
+    "The stable source event ID"
+  ],
+  "answer": 2,
+  "explain": "The same event can arrive at different times and over different connections."
+}

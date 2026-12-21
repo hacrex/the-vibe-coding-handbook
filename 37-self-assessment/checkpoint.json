@@ -1,0 +1,10 @@
+{
+  "q": "Which artifact best supports a self-rating?",
+  "opts": [
+    "The number of saved prompts",
+    "A working example you can explain and modify",
+    "Time spent watching tutorials"
+  ],
+  "answer": 1,
+  "explain": "Independent changes provide evidence that you understand the behavior."
+}

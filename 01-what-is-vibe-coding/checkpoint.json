@@ -1,0 +1,10 @@
+{
+  "q": "The patch also changes a payment dependency. What should you do?",
+  "opts": [
+    "Isolate the label change and investigate the dependency separately",
+    "Update every dependency together",
+    "Accept both after a screenshot check"
+  ],
+  "answer": 0,
+  "explain": "A small scope makes unrelated changes visible and easier to reverse."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "What makes a change independently reviewable?",
+  "opts": [
+    "A large number of edited files",
+    "A description of the assistant used",
+    "A clear purpose and a checkable outcome"
+  ],
+  "answer": 2,
+  "explain": "Reviewers can compare a focused change against a single requirement."
+}

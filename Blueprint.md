@@ -62,7 +62,7 @@ This repository should become:
 # Recommended Repository Structure
 
 ```txt
-vibe-coding-zero-to-hero/
+the-vibe-coding-handbook/
 │
 ├── README.md
 ├── LICENSE

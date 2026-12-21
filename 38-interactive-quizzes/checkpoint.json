@@ -1,0 +1,10 @@
+{
+  "q": "What best demonstrates transfer after a quiz?",
+  "opts": [
+    "Memorizing the option letter",
+    "Repeating the same click",
+    "Applying the idea to a new case"
+  ],
+  "answer": 2,
+  "explain": "New examples test whether the reasoning extends beyond the original wording."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "What belongs in a public bug report?",
+  "opts": [
+    "A sanitized reproduction with version details",
+    "A complete environment file",
+    "Private customer records"
+  ],
+  "answer": 0,
+  "explain": "A small sanitized example lets others help without exposing private information."
+}

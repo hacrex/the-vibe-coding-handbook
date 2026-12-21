@@ -112,3 +112,7 @@ AI understands syntax better than business logic.
 
 ## Conclusion
 AI transforms backend development from a syntax-heavy task to an architectural one. By offloading boilerplate generation and query writing to AI, developers can focus on system design, scalability, and security. However, the responsibility for verifying logic and securing data remains firmly with the human developer.
+
+## Practice task
+
+Send the same fictional order twice with a single idempotency key. Verify that the server records one order and returns the original receipt.

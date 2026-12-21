@@ -447,10 +447,10 @@ var PHASES = [
     "name": "Case Studies",
     "status": "in-progress",
     "difficulty": "unknown",
-    "desc": "Real-World Analysis",
+    "desc": "Worked examples in delivery and reliability",
     "lessons": [
       {
-        "name": "Real-World Analysis",
+        "name": "Worked examples in delivery and reliability",
         "status": "in-progress",
         "type": "Guide",
         "lang": "—",
@@ -623,10 +623,10 @@ var PHASES = [
     "name": "Interactive Quizzes",
     "status": "in-progress",
     "difficulty": "intermediate",
-    "desc": "Quizzes & Certification Track",
+    "desc": "Quizzes and self-assessment",
     "lessons": [
       {
-        "name": "Quizzes & Certification Track",
+        "name": "Quizzes and self-assessment",
         "status": "in-progress",
         "type": "Guide",
         "lang": "—",

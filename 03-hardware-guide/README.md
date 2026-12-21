@@ -621,3 +621,7 @@ Now that you know about hardware:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Measure memory use before loading a local model and again during a long prompt. Record model size, context length and peak memory.

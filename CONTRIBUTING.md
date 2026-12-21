@@ -140,6 +140,10 @@ git push origin feature/add-your-content-name
 
 ### File Structure
 
+For each numbered lesson, include one **Practice task** with an observable result. Add a sibling `checkpoint.json` modeled on [the introduction](00-introduction/checkpoint.json). Write a question in `q`, two to four distinct choices in `opts`, the zero-based correct index in `answer`, and a rationale in `explain`. Verify the correct choice after reordering options.
+
+Label fictional cases and sample data explicitly. For real outcomes, include a primary source, timeframe and baseline. For product pricing and model lists, link to the provider and record when you checked it.
+
 Each section should have a `README.md` with this structure:
 
 ```markdown

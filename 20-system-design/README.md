@@ -759,3 +759,7 @@ Remember: AI is a tool to augment your thinking, not replace it. Always apply cr
 - Build a portfolio of architecture diagrams and ADRs
 - Contribute to open-source projects to see real architectures
 - Study system design interviews from top tech companies
+
+## Practice task
+
+Sketch a request path through a cache and database. Change a product price and specify when readers must see the new value.

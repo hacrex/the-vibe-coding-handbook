@@ -217,3 +217,7 @@ To add a contribution badge to your GitHub profile:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Draft a community question with a minimal example, expected result and actual output. Replace personal data and secrets with fictional values.

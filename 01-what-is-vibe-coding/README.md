@@ -488,3 +488,7 @@ Think about these and share in discussions:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Ask an assistant to change a button label. Review the diff and list every file that needed to change.

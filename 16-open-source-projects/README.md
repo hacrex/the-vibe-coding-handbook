@@ -213,3 +213,7 @@ Use open source as a learning laboratory.
 
 ## Conclusion
 AI is reshaping open source collaboration, making it easier to contribute, maintain projects, and learn from others. While challenges around quality, licensing, and community dynamics remain, thoughtful integration of AI tools can strengthen the open source ecosystem. The key is maintaining human oversight, fostering inclusive communities, and using AI to amplify rather than replace human creativity and judgment.
+
+## Practice task
+
+Find a documentation issue in a project you use. Reproduce it in a clean checkout and draft a minimal patch with verification steps.

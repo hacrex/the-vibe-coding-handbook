@@ -349,3 +349,7 @@ kubectl rollout status deployment/my-app
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Sketch a rollout where a new pod starts but cannot serve requests yet. Describe how traffic should behave until it is ready.

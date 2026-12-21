@@ -956,3 +956,7 @@ ollama pull kimi-k3
 ---
 
 *Last updated: November 2026*
+
+## Practice task
+
+Create a project with two functions named save in different modules. Rename just one using the editor and inspect its callers.

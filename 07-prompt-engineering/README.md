@@ -607,3 +607,7 @@ Before sending your prompt, verify:
 **💡 Remember:** The quality of your output depends on the quality of your input. Invest time in crafting good prompts!
 
 </div>
+
+## Practice task
+
+Rewrite “fix totals” with sample inputs, expected output and one forbidden change. Have a peer predict the test before seeing your code.

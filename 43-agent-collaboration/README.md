@@ -309,3 +309,7 @@ Agents read from and write to the blackboard before and after each task.
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Give two agents separate files to edit and agree on a shared function signature. Write a test that exercises both contributions together.

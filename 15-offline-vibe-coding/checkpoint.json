@@ -1,0 +1,10 @@
+{
+  "q": "Which check demonstrates offline inference?",
+  "opts": [
+    "A new response while disconnected",
+    "A cached chat transcript",
+    "An installed desktop icon"
+  ],
+  "answer": 0,
+  "explain": "A fresh prompt tests the runtime and model together."
+}

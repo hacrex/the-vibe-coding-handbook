@@ -1,0 +1,10 @@
+{
+  "q": "Which check best tests onboarding?",
+  "opts": [
+    "A fresh install using the published instructions",
+    "A count of included files",
+    "A run on the original author’s configured machine"
+  ],
+  "answer": 0,
+  "explain": "A clean setup reveals hidden assumptions about local state."
+}

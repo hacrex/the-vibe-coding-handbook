@@ -1,0 +1,10 @@
+{
+  "q": "What determines whether a five-minute cache is acceptable?",
+  "opts": [
+    "The maximum stale period the business allows",
+    "The length of the cache key",
+    "The number of frontend components"
+  ],
+  "answer": 0,
+  "explain": "A cache policy must satisfy the freshness requirement."
+}

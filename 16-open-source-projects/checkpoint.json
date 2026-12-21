@@ -1,0 +1,10 @@
+{
+  "q": "What helps a maintainer validate the fix?",
+  "opts": [
+    "A broad rewrite of unrelated pages",
+    "Exact steps and observed output",
+    "A screenshot without context"
+  ],
+  "answer": 1,
+  "explain": "Reproduction steps let another person confirm the original problem and the fix."
+}

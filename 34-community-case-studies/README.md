@@ -1,7 +1,7 @@
 # 📖 34 - Community Case Studies & Failure Analyses
 
 > **The best way to learn vibe coding is not from a tutorial — it is from someone who shipped it, broke it, and fixed it.**
-> **Real-world case studies show what works, what fails, and how teams recover when AI-generated code meets production.**
+> Treat the stories and numerical outcomes below as illustrative scenarios unless an original public report is linked.
 
 **Difficulty:** 🟡 Intermediate · **Reading time:** ~12 minutes
 
@@ -252,3 +252,7 @@ Before you ship your next AI-built project:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Rewrite a success story using separate paragraphs for observations, interpretation and uncertainty. Identify one missing source.

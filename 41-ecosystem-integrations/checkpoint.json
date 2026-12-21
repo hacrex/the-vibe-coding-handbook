@@ -1,0 +1,10 @@
+{
+  "q": "Where should tool arguments be validated?",
+  "opts": [
+    "At the tool boundary before execution",
+    "After the action has completed",
+    "Only in the final chat message"
+  ],
+  "answer": 0,
+  "explain": "Validation before execution prevents invalid operations from reaching the service."
+}

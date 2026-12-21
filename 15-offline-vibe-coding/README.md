@@ -788,3 +788,7 @@ Now that you have local AI setup:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Download a small model and its runtime in advance. Disconnect the network and run a fresh prompt. List any dependencies that still try to connect.

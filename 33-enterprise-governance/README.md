@@ -243,3 +243,7 @@ Rate your organization's AI governance maturity (1 = weak, 5 = strong):
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Classify three example documents as public, internal and restricted. Record which tools may receive each class and who approves exceptions.

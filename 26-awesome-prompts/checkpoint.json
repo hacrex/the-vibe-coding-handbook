@@ -1,0 +1,10 @@
+{
+  "q": "How can you tell whether a revised prompt improved results?",
+  "opts": [
+    "Score both versions against the same examples",
+    "Compare the word counts alone",
+    "Count the adjectives"
+  ],
+  "answer": 0,
+  "explain": "A fixed evaluation set makes changes in behavior easier to interpret."
+}

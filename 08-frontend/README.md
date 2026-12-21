@@ -91,3 +91,7 @@ Generated code may include unnecessary re-renders or large bundle sizes.
 
 ## Conclusion
 Frontend development with AI shifts the focus from syntax memorization to architectural thinking and design refinement. By mastering prompt engineering for UI generation, developers can prototype faster, maintain higher consistency, and focus more on user experience and interaction logic.
+
+## Practice task
+
+Build a labeled email field. Tab to it, submit an invalid address and check whether the error is available to a screen reader.

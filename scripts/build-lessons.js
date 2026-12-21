@@ -40,6 +40,14 @@ function buildLessons(phases, origin) {
       '<meta property="og:description" content="' + desc + '">'
     ].join('\n  ');
     let article = '<article class="lesson-article">' + body + '</article>';
+    const checkpoint = JSON.parse(read(path.join(dir, 'checkpoint.json')));
+    const {q, opts, answer, explain} = checkpoint;
+    if (!q || !explain || !Array.isArray(opts) || opts.length < 2 || opts.length > 4 ||
+        new Set(opts).size !== opts.length || !Number.isInteger(answer) || !opts[answer]) {
+      throw Error('Invalid checkpoint for ' + slug);
+    }
+    const encoded = JSON.stringify(checkpoint).replace(/</g, '\\u003c');
+    article += '<script type="application/json" id="checkpoint">' + encoded + '</script>';
     const quiz = path.join(dir, 'quiz.json');
     if (fs.existsSync(quiz)) {
       const data = JSON.stringify(JSON.parse(read(quiz))).replace(/</g, '\\u003c');

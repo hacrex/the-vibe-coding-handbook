@@ -486,3 +486,7 @@ You now have a roadmap! Here's what to do:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Serve a folder containing index.html on localhost. Change its heading and verify the browser shows the edit after a reload.

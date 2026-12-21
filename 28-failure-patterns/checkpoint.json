@@ -1,0 +1,10 @@
+{
+  "q": "Which evidence makes a failure report actionable?",
+  "opts": [
+    "A guess about who caused it",
+    "An assistant confidence score",
+    "A minimal reproduction and expected behavior"
+  ],
+  "answer": 2,
+  "explain": "A repeatable example gives the team a way to verify a repair."
+}

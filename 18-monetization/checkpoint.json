@@ -1,0 +1,10 @@
+{
+  "q": "What remains after that hosting charge?",
+  "opts": [
+    "$2.50",
+    "$30",
+    "$20"
+  ],
+  "answer": 2,
+  "explain": "Twelve groups of a thousand views earn $30 before the $10 cost. Real RPM varies."
+}

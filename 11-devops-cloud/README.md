@@ -110,3 +110,7 @@ Kubernetes manifests are notoriously YAML-heavy. AI simplifies deployment config
 
 ## Conclusion
 DevOps and Cloud Engineering are ripe for AI automation. From generating complex Terraform modules to debugging obscure Kubernetes errors, AI reduces the cognitive load on engineers. This allows teams to focus on architecture, reliability, and innovation rather than wrestling with YAML syntax and CLI flags. However, human oversight is crucial to ensure security policies are enforced and costs remain controlled.
+
+## Practice task
+
+Draw the path from a commit to production. Label the artifact identifier at each stage and trace a rollback to a known version.

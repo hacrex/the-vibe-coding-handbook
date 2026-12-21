@@ -1,0 +1,10 @@
+{
+  "q": "Why prefer a symbol rename here?",
+  "opts": [
+    "It edits every matching string",
+    "It automatically commits the result",
+    "It can distinguish references by scope"
+  ],
+  "answer": 2,
+  "explain": "A language-aware editor can follow a particular definition."
+}

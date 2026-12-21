@@ -1,0 +1,10 @@
+{
+  "q": "Where must ownership be enforced?",
+  "opts": [
+    "In server-side authorization for each request",
+    "Only in the navigation menu",
+    "Only in a hidden form field"
+  ],
+  "answer": 0,
+  "explain": "Clients can send requests independently of the visible interface."
+}

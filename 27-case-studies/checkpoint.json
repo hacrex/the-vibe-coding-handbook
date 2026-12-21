@@ -1,0 +1,10 @@
+{
+  "q": "Why include review time in the comparison?",
+  "opts": [
+    "It contributes to the total cost of delivering a change",
+    "It guarantees a positive result",
+    "It measures the number of users"
+  ],
+  "answer": 0,
+  "explain": "Drafting speed alone can hide extra verification work."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "A client requests a fourth page. What should precede work?",
+  "opts": [
+    "An immediate production edit",
+    "An unannounced invoice",
+    "Agreement on the revised scope, fee and timeline"
+  ],
+  "answer": 2,
+  "explain": "A written change request gives both parties a chance to agree."
+}

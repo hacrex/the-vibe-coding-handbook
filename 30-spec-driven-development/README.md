@@ -323,3 +323,7 @@ Now that you understand spec-driven development:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Write an acceptance criterion for a coupon that expires at midnight UTC. Specify expected outcomes one second before and exactly at expiry.

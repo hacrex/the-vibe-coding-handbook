@@ -262,3 +262,7 @@ Smooth transitions between regions.
 
 ## Conclusion
 Real-world software development requires balancing speed, quality, and collaboration. AI enhances professional workflows by automating routine tasks, facilitating communication, and providing insights from data. The key is integrating AI thoughtfully into existing processes rather than disrupting what works. Start with small experiments, measure impact, and scale what improves team effectiveness and developer satisfaction.
+
+## Practice task
+
+Turn one feature request into a sequence of small commits. For each commit, identify one behavior that must remain unchanged.

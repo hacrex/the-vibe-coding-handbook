@@ -1,0 +1,10 @@
+{
+  "q": "Why can a model that fits at startup run out of memory later?",
+  "opts": [
+    "The context cache grows during inference",
+    "The screen resolution controls model size",
+    "The weight file expands on disk with every reply"
+  ],
+  "answer": 0,
+  "explain": "Weights are only part of the working memory budget."
+}

@@ -1,0 +1,10 @@
+{
+  "q": "A walkthrough uses a different tool version. What should you do first?",
+  "opts": [
+    "Replace the entire project",
+    "Assume every flag is unchanged",
+    "Check the installed version and matching documentation"
+  ],
+  "answer": 2,
+  "explain": "Version differences often explain changed defaults and command options."
+}

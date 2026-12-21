@@ -1,0 +1,10 @@
+{
+  "q": "The correct passage never reaches the model. What should you inspect first?",
+  "opts": [
+    "Retrieval results and document indexing",
+    "The final answer font",
+    "The response length limit alone"
+  ],
+  "answer": 0,
+  "explain": "An answer cannot reliably cite missing evidence."
+}

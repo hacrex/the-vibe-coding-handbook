@@ -2,7 +2,7 @@
 
 A comprehensive guide to AI models for software development, including frontier models, open-source models, coding-specific models, and how to choose the right model for each task.
 
-> **Last updated: November 2026** — reflects the current model lineup (Claude 5.5/Fable 5.1, GPT-6, Gemini 4, Kimi K3, GLM-5.3, DeepSeek V4), current pricing, and November 2026 benchmarks.
+> **Check before choosing a tool.** Model names, availability, prices and benchmark figures below are unverified snapshots. Confirm the exact model ID and region in the provider’s catalog. Test your own workload before budgeting.
 
 ---
 
@@ -902,3 +902,7 @@ python -m vllm.entrypoints.api_server \
 ---
 
 *Last updated: November 2026*
+
+## Practice task
+
+Give two models the same failing function and three hidden tests. Record passing tests, elapsed time and cost for each attempt.

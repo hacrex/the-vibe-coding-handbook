@@ -1,0 +1,10 @@
+{
+  "q": "How can a field expose its error text?",
+  "opts": [
+    "Turn the border red",
+    "Associate the message using aria-describedby",
+    "Put the error in a background image"
+  ],
+  "answer": 1,
+  "explain": "The association lets assistive technology find the explanation."
+}

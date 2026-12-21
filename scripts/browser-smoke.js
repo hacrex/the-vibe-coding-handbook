@@ -61,6 +61,14 @@ const server = http.createServer((req, res) => {
     assert.match(await page.locator('.lesson-article h1').first().innerText(), /Introduction/i);
     assert(await page.locator('.lesson-article p').count() > 0);
     assert(await page.locator('#quizContainer').count());
+    const checkpoint = JSON.parse(await page.locator('#checkpoint').textContent());
+    const choices = page.locator('#quizContainer button.quiz-option');
+    await choices.nth((checkpoint.answer + 1) % checkpoint.opts.length).click();
+    assert(await page.locator('#quiz-explain-0').isVisible());
+    assert(!await page.evaluate(() => window.AIFSProgress.isLessonComplete('00-introduction')));
+    await page.reload();
+    await choices.nth(checkpoint.answer).click();
+    assert(await page.evaluate(() => window.AIFSProgress.isLessonComplete('00-introduction')));
     assert.deepStrictEqual(errors, []);
     const plain = await browser.newPage({javaScriptEnabled: false});
     await plain.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:') ? route.continue() : route.abort());

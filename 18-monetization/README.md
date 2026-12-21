@@ -315,3 +315,7 @@ Be honest about AI use.
 
 ## Conclusion
 AI dramatically lowers barriers to monetizing development skills. Whether through services, products, or content, AI amplifies your output and value. The key is focusing on outcomes and value delivery rather than hours worked. Start small, validate quickly with AI assistance, and scale what works. Remember: AI is your competitive advantage—use it to deliver better results faster than traditional developers.
+
+## Practice task
+
+Estimate revenue for 12000 page views at a hypothetical page RPM of $2.50. Subtract $10 hosting and list excluded expenses.

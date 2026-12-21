@@ -1,0 +1,10 @@
+{
+  "q": "Which detail makes the prompt verifiable?",
+  "opts": [
+    "An example with an expected total",
+    "A longer role description",
+    "A request for elegant code"
+  ],
+  "answer": 0,
+  "explain": "An expected output gives the reviewer a concrete comparison."
+}

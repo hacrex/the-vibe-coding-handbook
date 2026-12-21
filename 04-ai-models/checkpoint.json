@@ -1,0 +1,10 @@
+{
+  "q": "What makes the comparison fairer?",
+  "opts": [
+    "Compare each model on its best example",
+    "Use identical inputs and grading tests",
+    "Give one model the answer key"
+  ],
+  "answer": 1,
+  "explain": "Changing the task changes what the scores measure."
+}

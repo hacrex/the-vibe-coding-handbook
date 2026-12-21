@@ -180,3 +180,7 @@ You do not need to complete all levels. Stop where your goals require.
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Choose one skill you rated highly. Rebuild a small example without assistance and record the first step where you need help.

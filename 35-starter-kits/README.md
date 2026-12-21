@@ -210,3 +210,7 @@ Before you start building on a starter kit:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Use a starter kit in a clean directory. Follow only its documented steps and note the first missing dependency or environment setting.

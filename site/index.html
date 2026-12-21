@@ -879,9 +879,9 @@
           <span class="stat-row-value" data-stat="phases-frac">0 / 0</span>
         </div>
         <div class="stat-row">
-          <span class="stat-row-label">Languages</span>
+          <span class="stat-row-label">Practice tasks</span>
           <span class="stat-row-bar" data-bar="languages" style="--bar-pct:100%;" aria-hidden="true">bar</span>
-          <span class="stat-row-value">3</span>
+          <span class="stat-row-value" data-stat="tasks">46</span>
         </div>
         <div class="stat-row">
           <span class="stat-row-label">Glossary Terms</span>
@@ -934,7 +934,7 @@
       <div class="colophon-grid">
         <div class="colophon-eyebrow reveal reveal--left">Colophon</div>
         <div class="reveal" style="--stagger-delay: 80ms;">
-          <p>The entire curriculum is on GitHub. Clone it, fork it, learn at your own pace. No paywall, no signup. Every lesson has runnable code in Python, TypeScript, Rust, or Julia, depending on what fits the concept best.</p>
+          <p>The entire curriculum is on GitHub. Clone it, fork it, learn at your own pace. No paywall, no signup. Each numbered lesson includes a practice task and a question with an explanation.</p>
           <div class="colophon-cmd">
             <code id="cloneCmd">git clone https://github.com/hacrex/the-vibe-coding-handbook.git</code>
             <button class="copy-btn" id="copyBtn" aria-label="Copy command" type="button">cp</button>
@@ -947,24 +947,24 @@
       <div class="progress-info-grid">
         <div class="progress-info-eyebrow reveal reveal--left">How Current Progress Works</div>
         <div class="progress-info-body reveal" style="--stagger-delay: 100ms;">
-          <p>The progress tracking system is <strong>100% local</strong> (stored in your browser's localStorage):</p>
+                <p>Your progress stays in this browser. You can study without an account.</p>
           <div class="progress-steps">
             <div class="progress-step">
               <span class="progress-step-num">1</span>
               <div class="progress-step-content">
-                <strong>Tracking:</strong> When you complete a lesson quiz in lesson.html, progress.js saves completion status to localStorage under key <code>aifs:progress:v1</code>
+                Answer the lesson question correctly to mark it complete. Reload the lesson to try again.
               </div>
             </div>
             <div class="progress-step">
               <span class="progress-step-num">2</span>
               <div class="progress-step-content">
-                <strong>Display:</strong> On the homepage (index.html), the "Current Progress" section calls <code>computeStats()</code> which counts total lessons from data.js, checks localStorage for completed lessons, and calculates percentages for the progress bars
+                Return to the homepage to see how many lessons you have finished and resume your last visit.
               </div>
             </div>
             <div class="progress-step">
               <span class="progress-step-num">3</span>
               <div class="progress-step-content">
-                <strong>Sync:</strong> Progress syncs across tabs automatically via the storage event listener
+                Export your progress before clearing browser data or switching devices. Import the file in the new browser to continue.
               </div>
             </div>
           </div>

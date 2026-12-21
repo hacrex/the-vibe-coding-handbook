@@ -154,3 +154,7 @@ After applying a fix, ask AI to validate:
 
 ## Conclusion
 AI transforms testing and debugging from tedious, time-consuming tasks into strategic activities. By automating test generation and accelerating bug identification, developers can focus on designing robust systems and delivering high-quality software. However, human judgment remains essential for validating AI suggestions and ensuring comprehensive coverage of business logic and edge cases.
+
+## Practice task
+
+Write a failing test for an empty cart before changing the total function. Verify it fails for the expected reason, then passes after your fix.

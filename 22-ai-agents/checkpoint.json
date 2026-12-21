@@ -1,0 +1,10 @@
+{
+  "q": "What should happen when the budget runs out?",
+  "opts": [
+    "Silently restart the loop",
+    "Expand permissions automatically",
+    "Stop and report remaining work"
+  ],
+  "answer": 2,
+  "explain": "A bound only protects the user if execution actually stops."
+}

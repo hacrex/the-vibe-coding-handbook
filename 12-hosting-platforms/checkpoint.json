@@ -1,0 +1,10 @@
+{
+  "q": "The homepage works but a direct lesson URL returns 404. What should you inspect first?",
+  "opts": [
+    "The analytics dashboard",
+    "The published file tree and routing rules",
+    "The heading font"
+  ],
+  "answer": 1,
+  "explain": "A host needs a matching file or rewrite for each incoming path."
+}

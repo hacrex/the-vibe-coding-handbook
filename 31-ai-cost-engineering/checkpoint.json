@@ -1,0 +1,10 @@
+{
+  "q": "What is the cost per accepted result?",
+  "opts": [
+    "$0.50",
+    "$0.30",
+    "$0.20"
+  ],
+  "answer": 0,
+  "explain": "Divide all spending, including retries, by the 12 usable results."
+}

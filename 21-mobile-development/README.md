@@ -538,3 +538,7 @@ AI-powered mobile development dramatically speeds up development while maintaini
 - Master debugging and profiling tools
 - Stay updated with framework releases
 - Contribute to open-source mobile projects
+
+## Practice task
+
+Save a draft on a phone, turn on airplane mode and restart the app. Reconnect and verify that exactly one copy syncs.

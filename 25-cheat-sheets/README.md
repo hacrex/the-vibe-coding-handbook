@@ -28,9 +28,11 @@ CONTEXT + TASK + CONSTRAINTS + FORMAT = Effective Prompt
 ```bash
 git status          # Check state
 git add -p          # Stage interactively
-git commit -m ""    # Commit
+git commit -m "Validate totals"    # Commit
 git push            # Push
-git reset --hard    # Discard changes
+git diff            # Inspect unstaged edits
+git diff --cached   # Inspect staged edits
+git restore --staged README.md  # Unstage and keep edits
 git reflog          # Find lost commits
 ```
 
@@ -46,11 +48,18 @@ git reflog          # Find lost commits
 
 ## SQL Patterns
 ```sql
-SELECT * FROM table WHERE condition LIMIT 10;
-SELECT col, COUNT(*) FROM table GROUP BY col;
-SELECT * FROM t1 JOIN t2 ON t1.id = t2.fk;
+CREATE TABLE orders (id INTEGER PRIMARY KEY, customer TEXT, cents INTEGER);
+INSERT INTO orders VALUES (1, 'Ari', 500), (2, 'Ari', 200), (3, 'Jo', 300);
+SELECT customer, COUNT(*) AS orders, SUM(cents) AS total_cents
+FROM orders GROUP BY customer ORDER BY customer;
 ```
+
+Run this in a new SQLite database. Ari should have two orders totaling 700 cents. Jo should have one totaling 300. Add a fourth order and predict which row changes before running the query again.
 
 ---
 
 **Tip**: Customize these cheats for your workflow!
+
+## Practice task
+
+Stage one small edit with git add -p. Compare git diff and git diff --cached before committing.

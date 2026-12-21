@@ -1,0 +1,10 @@
+{
+  "q": "What must be tested beyond visual similarity?",
+  "opts": [
+    "Only the number of colors",
+    "The screenshot file size",
+    "Keyboard interaction and accessible labels"
+  ],
+  "answer": 2,
+  "explain": "A still image cannot show focus order or how controls are announced."
+}

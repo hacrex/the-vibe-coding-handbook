@@ -1,0 +1,10 @@
+{
+  "q": "What removes ambiguity at the boundary?",
+  "opts": [
+    "An explicit timezone and inclusive or exclusive cutoff",
+    "A longer product description",
+    "A screenshot of the coupon"
+  ],
+  "answer": 0,
+  "explain": "The exact cutoff determines which comparison operator to use."
+}

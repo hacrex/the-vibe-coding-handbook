@@ -1,0 +1,10 @@
+{
+  "q": "An old heading persists. Which check narrows down the cause?",
+  "opts": [
+    "Compare the served document with the file you edited",
+    "Switch editors",
+    "Change the font family"
+  ],
+  "answer": 0,
+  "explain": "The server may be serving a different folder or a cached response."
+}

@@ -213,6 +213,20 @@ Suggest improvements in:
 - Infrastructure"
 ```
 
+## Worked example · Is retrieval or generation failing?
+
+Build a tiny collection with two passages. Passage A says that an unopened item can be returned within 14 days. Passage B says that shipping takes three working days. Keep the passage IDs in your logs.
+
+| Question | Expected evidence | Acceptable answer |
+|---|---|---|
+| How long do I have to return an unopened item? | A | 14 days |
+| How long does shipping take? | B | Three working days |
+| Are international returns free? | Neither | The policy does not say |
+
+Run the questions with the top two retrieved passages visible. If only B appears for the returns question, check the index and ranking. If A appears but the answer says 30 days, inspect how the prompt uses the supplied evidence. For the third question, count a confident guess as a failure even when the response contains a citation.
+
+Score retrieval on the two answerable questions and report the unsupported question separately. A system that finds both passages and invents a shipping policy still needs work.
+
 ## Practice Projects
 
 1. **Documentation Chatbot**: Company docs Q&A
@@ -226,3 +240,7 @@ Suggest improvements in:
 ## Conclusion
 
 RAG bridges the gap between LLMs and specific knowledge. Start simple, measure rigorously, and iterate based on user feedback.
+
+## Practice task
+
+Write three questions about a short handbook chapter, including one it cannot answer. Record which passage was retrieved before judging each answer.

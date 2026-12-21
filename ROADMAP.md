@@ -37,8 +37,8 @@
 - **Added self-assessment & certification track** (Section 37) — skill rubrics, readiness score, Levels 1–3 certification
 
 ## Phase 7 — Interactive & Ecosystem ✅
-- **Added interactive quizzes & certification track** (Section 38) — browser-based quizzes, Levels 1–3 certification
-- **Added video tutorials & walkthroughs** (Section 39) — first app, agent workflows, K8s deployment, incident response
+- **Added interactive quizzes** (Section 38) — one checkpoint per lesson and three written practice sets
+- **Added video walkthrough outlines** (Section 39) — first app, agent workflows, K8s deployment, incident response
 - **Added community discussion & contribution tooling** (Section 40) — discussion channels, norms, contribution workflow, recognition
 - **Added ecosystem integrations** (Section 41) — MCP server marketplace, agent templates, config sharing, building MCP servers
 

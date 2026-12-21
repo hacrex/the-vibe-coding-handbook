@@ -1,0 +1,10 @@
+{
+  "q": "Why run the test before the fix?",
+  "opts": [
+    "To produce a longer error log",
+    "To measure test suite size",
+    "To show it detects the original defect"
+  ],
+  "answer": 2,
+  "explain": "A test that already passes may exercise the wrong path."
+}

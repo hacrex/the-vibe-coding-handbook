@@ -153,7 +153,7 @@ graph LR
 ## 📁 Repository Structure
 
 ```
-vibe-coding-zero-to-hero/
+the-vibe-coding-handbook/
 ├── 📘 README.md                 # You are here! Main guide
 ├── 📜 Blueprint.md              # Detailed curriculum blueprint
 ├── 🤝 CONTRIBUTING.md           # How to contribute
@@ -246,7 +246,7 @@ Track your progress with these milestones:
 - 💡 **Showcase**: Share your projects in the showcase section
 
 ### Connect With Us
-- 🌐 **Website**: [vibingcode.dev](https://vibingcode.dev/)
+- 🌐 **Website**: [Live handbook](https://vibingcode.vercel.app/)
 - 💬 **Discord**: [Join Link]
 - 🐦 **Twitter**: [@VibeCodingRepo]
 - 📧 **Newsletter**: [Subscribe Link]
@@ -317,3 +317,7 @@ Use this template to track your journey:
 Made with ❤️ by the Vibe Coding Community
 
 </div>
+
+## Practice task
+
+Write a one-sentence goal for a shopping list. Give a friend two steps that prove an item survives a reload.

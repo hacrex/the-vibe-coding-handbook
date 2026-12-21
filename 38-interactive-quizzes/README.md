@@ -1,55 +1,15 @@
-# 📊 38 - Interactive Quizzes & Certification Track
+# Interactive quizzes and self-assessment
 
-> **Reading is not the same as knowing.** This section turns the handbook's self-assessment rubrics (section 37) into web-based quizzes you can take in the browser, plus a certification track you can complete at your own pace.
-> **Test your knowledge, close the gaps, and certify when you're ready.**
+Each numbered lesson has a short browser question and an exercise you can try independently. The three levels below are optional practice sets. Use the examples to prepare for the [capstones in section 37](../37-self-assessment/).
 
-**Difficulty:** 🟡 Intermediate · **Reading time:** ~10 minutes
+## How to use the questions
 
----
+1. Open a lesson in the [catalog](https://vibingcode.vercel.app/catalog.html). Read the example and try the exercise before answering.
+2. Select an answer under **Test Your Understanding**. The explanation appears immediately. Reload the page to try again.
+3. A correct answer marks the lesson complete in this browser. Use the homepage export before changing devices or domains.
+4. For the written examples below, cover the options and explain your decision first. The checkmarks identify the suggested answers.
 
-## 📖 Table of Contents
-
-- [How the Interactive Track Works](#-how-the-interactive-track-works)
-- [Quiz Structure by Level](#-quiz-structure-by-level)
-- [Level 1 — AI-Assisted Builder Quiz](#-level-1-ai-assisted-builder-quiz)
-- [Level 2 — AI-Native Developer Quiz](#-level-2-ai-native-developer-quiz)
-- [Level 3 — AI Systems Engineer Quiz](#-level-3-ai-systems-engineer-quiz)
-- [Taking a Quiz in the Browser](#-taking-a-quiz-in-the-browser)
-- [Certification & Badges](#-certification--badges)
-- [Practical Checklist](#-practical-checklist)
-- [Key Takeaways](#-key-takeaways)
-- [Next Steps](#-next-steps)
-
----
-
-## 🎯 How the Interactive Track Works
-
-The certification track from section 37 has three levels. Each level maps to a browser-based quiz hosted in the handbook's site (`site/lesson.html`). Quizzes are:
-
-- **Multiple choice** — 10 questions per level
-- **Scenario-based** — you review agent-generated code and decide whether to ship, refactor, or reject
-- **Auto-graded** — immediate feedback with explanations for every answer
-- **Retakeable** — take each quiz as many times as you need
-
-**Passing score:** 80% (8/10) per level. You must pass Level 1 before attempting Level 2, and Level 2 before Level 3.
-
----
-
-## 📝 Quiz Structure by Level
-
-| Level | Questions | Focus | Passing score |
-|-------|-----------|-------|---------------|
-| Level 1 | 10 | Tool selection, prompting, reading agent output, basic deploy | 8/10 |
-| Level 2 | 10 | Spec-driven development, agent pairing, model routing, cost tracking | 8/10 |
-| Level 3 | 10 | K8s deployment, governance, incident response, compliance | 8/10 |
-
-Each quiz question includes:
-- A realistic scenario (e.g., "An agent generated this Dockerfile — is it safe?")
-- 4 answer choices (one correct)
-- An explanation of why the correct answer is right
-- A link back to the relevant handbook section for review
-
----
+Completion is a personal study record. There is no proctored exam, required score, public roster or externally verified credential.
 
 ## 1️⃣ Level 1 — AI-Assisted Builder Quiz
 
@@ -85,7 +45,7 @@ Each quiz question includes:
 
 ## 2️⃣ Level 2 — AI-Native Developer Quiz
 
-**Prerequisites:** Level 1 passed; read sections 04, 07, 30, 31, 32
+**Prerequisites:** Level 1 practice; read sections 04, 07, 30, 31, 32
 
 **Sample questions:**
 
@@ -107,17 +67,16 @@ Each quiz question includes:
    - C) Skip tests — refactoring doesn't change behavior
    - D) Deploy after each file without review
 
-4. **Gartner warned AI coding costs could exceed average developer salaries by what year?**
-   - A) 2027
-   - B) 2028 ✅
-   - C) 2030
-   - D) Never
+4. **A model costs $8 for 40 attempts. Only 20 outputs are usable. What is the cost per usable output?**
+   - A) $0.20
+   - B) $0.40 ✅
+   - C) $8.00
 
 ---
 
 ## 3️⃣ Level 3 — AI Systems Engineer Quiz
 
-**Prerequisites:** Level 2 passed; read sections 14, 33, 36
+**Prerequisites:** Level 2 practice; read sections 14, 33, 36
 
 **Sample questions:**
 
@@ -147,76 +106,6 @@ Each quiz question includes:
 
 ---
 
-## 🌐 Taking a Quiz in the Browser
+## Practice task
 
-Quizzes are served from the handbook site:
-
-1. Open the handbook site (`https://vibingcode.dev` or your local clone)
-2. Navigate to **Catalog** → select the level you want
-3. Click **Start Quiz** — 10 questions, auto-graded
-4. Review explanations for any missed questions
-5. Retake until you score 8/10
-
-**Quiz URLs (when deployed):**
-- Level 1: `/lesson.html?path=phases/38-self-assessment/quiz-level-1`
-- Level 2: `/lesson.html?path=phases/38-self-assessment/quiz-level-2`
-- Level 3: `/lesson.html?path=phases/38-self-assessment/quiz-level-3`
-
-> The quiz frontend is part of Phase 7's interactive build. Until it's deployed, use the self-assessment rubrics in section 37 to score yourself manually.
-
----
-
-## 🏆 Certification & Badges
-
-| Level | Badge | What it means |
-|-------|-------|---------------|
-| Level 1 | 🏗️ AI-Assisted Builder | Can ship small AI-built apps safely |
-| Level 2 | 🧠 AI-Native Developer | Can run spec-driven agent workflows with cost controls |
-| Level 3 | 🚀 AI Systems Engineer | Can deploy and operate AI-built production systems |
-
-**How to certify:**
-1. Pass the quiz for a level (80%+)
-2. Complete the capstone task for that level (section 37)
-3. Document your work — app URL, PR history, case study
-4. Self-certify by adding your name to the public certification roster (submit a PR to `38-interactive-quizzes/certified/`)
-
-Certification is self-paced and free. There is no expiry, but we recommend re-taking quizzes annually as the AI landscape changes.
-
----
-
-## ✅ Practical Checklist
-
-- [ ] Read section 37 (self-assessment rubrics) first
-- [ ] Score yourself on all 13 chapter areas
-- [ ] Take Level 1 quiz; retake until 8/10
-- [ ] Complete Level 1 capstone (deploy small app with tests + security scan)
-- [ ] Take Level 2 quiz; complete Level 2 capstone (spec-driven refactor)
-- [ ] Take Level 3 quiz; complete Level 3 capstone (K8s deploy + incident drill)
-- [ ] Submit a case study to section 34
-- [ ] Add yourself to the certification roster
-
----
-
-## 🔑 Key Takeaways
-
-- **Reading ≠ knowing** — quizzes test whether you can apply the concepts
-- **Three levels** map to increasing responsibility: builder → developer → systems engineer
-- **80% passing score** with scenario-based questions and explanations
-- **Certification is self-paced and free** — complete capstone tasks to certify
-- **Re-take annually** — the AI landscape changes fast
-
----
-
-## 🚀 Next Steps
-
-- **Take the Level 1 self-assessment** in section 37 to find your starting point
-- **Read section 34** (case studies) to see real examples of each level in practice
-- **Read section 35** (starter kits) to jumpstart your capstone project
-
----
-
-<center>
-
-*Last updated: November 2026*
-
-</center>
+Answer a practice question before reading its explanation. Write a new example where one of the other options would make sense.

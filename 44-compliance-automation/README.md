@@ -275,3 +275,7 @@ AI-generated code that handles personal data must comply with privacy regulation
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Map one policy requirement to a control, evidence source, reviewer and review date. Identify what the evidence cannot establish.

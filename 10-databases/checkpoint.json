@@ -1,0 +1,10 @@
+{
+  "q": "What enforces uniqueness across simultaneous writes?",
+  "opts": [
+    "A check in one browser",
+    "Sorting the query results",
+    "A database uniqueness constraint"
+  ],
+  "answer": 2,
+  "explain": "Two callers can both pass a preliminary lookup before either writes."
+}

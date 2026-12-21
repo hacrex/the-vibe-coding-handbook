@@ -1,0 +1,10 @@
+{
+  "q": "What should you clarify before choosing an algorithm?",
+  "opts": [
+    "The length of the answer in lines",
+    "Whether duplicates must retain input order",
+    "The interviewer’s favorite editor"
+  ],
+  "answer": 1,
+  "explain": "Output ordering can affect both the algorithm and its storage needs."
+}

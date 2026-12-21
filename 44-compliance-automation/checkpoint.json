@@ -1,0 +1,10 @@
+{
+  "q": "What does a passing automated control check establish?",
+  "opts": [
+    "The tested condition held within the sampled scope",
+    "Every legal obligation is satisfied",
+    "Future changes are always compliant"
+  ],
+  "answer": 0,
+  "explain": "Evidence is limited by the test, time and systems covered."
+}

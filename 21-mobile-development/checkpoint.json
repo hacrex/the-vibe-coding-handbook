@@ -1,0 +1,10 @@
+{
+  "q": "What protects an unsent draft across restarts?",
+  "opts": [
+    "Durable local storage with a pending sync state",
+    "An in-memory variable",
+    "A loading indicator"
+  ],
+  "answer": 0,
+  "explain": "Process termination clears memory while durable storage survives."
+}

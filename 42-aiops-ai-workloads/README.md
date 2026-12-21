@@ -324,3 +324,7 @@ groups:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+Compare a canary with the previous release using error rate and latency over the same interval. Pick a threshold that pauses the rollout.

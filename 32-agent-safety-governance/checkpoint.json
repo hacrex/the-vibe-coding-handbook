@@ -1,0 +1,10 @@
+{
+  "q": "Which control enforces a read-only boundary?",
+  "opts": [
+    "A warning after the write",
+    "Tool permissions that reject writes",
+    "A role name in a prompt"
+  ],
+  "answer": 1,
+  "explain": "Permissions constrain the operation even if model instructions are misunderstood."
+}

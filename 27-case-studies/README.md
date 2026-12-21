@@ -1,49 +1,39 @@
-# Case Studies: Real-World Vibe Coding Success Stories
+# Case studies in AI-assisted development
 
-## Startup Stories
+These two fictional scenarios use sample data. Work out what you would recommend before reading the decision.
 
-### Case Study 1: MVP in 48 Hours
-- **Team**: 2 non-technical founders
-- **Tools**: Cursor + GPT-4
-- **Result**: Raised $500K seed round
-- **Key**: AI for frontend from Figma, backend scaffolding
+## A faster draft and a slower review
 
-### Case Study 2: Solo Founder to Series A
-- **Journey**: Non-technical → 15-person team in 2 years
-- **Tools**: Copilot daily, Claude for reviews
-- **Lesson**: Learning basics first, then building
+A team trials an assistant on four small form changes. They compare the results with four similar changes from the previous week. The table gives average minutes per accepted change.
 
-## Enterprise Adoption
+| Step | Previous week | Pilot |
+|---|---|---|
+| Draft implementation | 45 | 20 |
+| Review and corrections | 15 | 30 |
+| Run acceptance tests | 10 | 10 |
 
-### Fortune 500 Pilot (200+ developers)
-- **Results after 6 months**:
-  - 40% faster development
-  - 30% fewer bugs
-  - 85% developer satisfaction
-- **Success factors**: Guidelines, guardrails, measurement
+**Question.** Should the team budget half as much time for the next release?
 
-## Freelancer Transformations
+The previous total was 70 minutes. The pilot took 60 minutes, saving 10 minutes per change, or about 14%. The draft took less than half the time, but review absorbed 15 extra minutes. If review costs another 10 minutes, the saving disappears.
 
-### Junior to Senior Rates
-- **Before**: $50/hr, basic sites
-- **After**: $150/hr, full-stack apps
-- **Timeline**: 3 months upskilling with AI
+**Decision.** Keep the pilot small. Record why reviewers request changes. If missing validation dominates, give the assistant the input rules and a failing test up front. Compare total time and escaped defects on another batch. Four tasks from different weeks cannot establish that the assistant caused the change.
 
-## Key Takeaways
+## A booking that appears twice
 
-### Success Patterns
-1. Clear goals
-2. Human oversight
-3. Iterative approach
-4. Documentation
-5. Community sharing
+A tutor asks an assistant to add a booking form. A learner submits the form on a slow connection. The server saves the booking, but the response times out. The learner retries and receives two confirmations.
 
-### Common Pitfalls
-1. Over-reliance on AI
-2. Skipping security review
-3. Quality drift
-4. Knowledge silos
+**Question.** Does disabling the submit button solve this problem?
 
----
+Disabling the button reduces accidental clicks. It cannot tell the server that a retry after a timeout refers to the same booking. Give each booking attempt a stable identifier and reuse it for retries. Store the identifier with the booking under a uniqueness constraint scoped to the customer. Reject a reused identifier if the request details differ.
 
-**Remember**: AI augments human judgment, doesn't replace it.
+| Test | Expected result |
+|---|---|
+| Same customer and key, same details | One booking and the original receipt |
+| Same customer and key, changed details | A conflict with no second booking |
+| New key for a different available time | A separate booking |
+
+**Decision.** Simulate losing the first response after the database commit. Count bookings and confirmation jobs after the retry. Both counts should be one. See [backend design](../09-backend/) and [testing](../13-testing-debugging/) for the next steps.
+
+## Practice task
+
+Recalculate the pilot results with review time included. Write a two-sentence recommendation that acknowledges a limit of the evidence.

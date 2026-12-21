@@ -266,3 +266,7 @@ Every integration you add is a new attack surface:
 *Last updated: November 2026*
 
 </center>
+
+## Practice task
+
+List the inputs and permissions of one integration. Use a mock tool to submit an invalid argument and confirm it fails before any side effect.
